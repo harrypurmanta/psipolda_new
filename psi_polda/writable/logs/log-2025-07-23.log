@@ -1,0 +1,35 @@
+WARNING - 2025-07-23 07:50:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 07:51:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 07:51:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 10:02:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 10:02:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 10:03:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-23 10:03:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-07-23 10:04:33 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-23 10:05:23 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-23 10:05:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-23 10:05:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

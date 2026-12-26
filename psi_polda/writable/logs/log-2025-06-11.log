@@ -1,0 +1,71 @@
+WARNING - 2025-06-11 09:08:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-06-11 09:08:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-06-11 09:08:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-06-11 09:32:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-06-11 09:32:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-06-11 09:42:18 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 09:42:23 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 09:42:54 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 09:43:07 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 10:12:36 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-11 10:12:54 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(188): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

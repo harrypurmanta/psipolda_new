@@ -1,0 +1,1966 @@
+WARNING - 2025-05-19 07:36:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 07:36:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 08:08:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 08:08:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-05-19 08:13:38 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:13:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:14:14 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:14:30 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:14:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:14:58 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:16:07 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:16:23 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:16:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:16:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:05 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:11 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:19 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:27 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:34 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:17:50 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:01 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:17 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:27 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:33 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:38 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:43 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:18:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:19:01 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:19:06 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:19:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:19:18 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:19:23 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:01 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:06 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:15 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:19 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:24 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:29 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:36 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:47 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:51 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:55 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:20:58 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:04 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:08 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:12 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:16 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:27 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:32 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:21:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:22:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:22:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:22:52 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:22:57 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:19 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:26 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:34 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:38 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:42 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:23:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:24:00 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:24:05 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:24:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:24:16 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:24:54 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:00 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:05 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:15 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:21 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:28 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:32 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:36 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:41 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:25:46 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:18 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:26 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:30 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:34 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:49 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:26:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:03 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:08 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:15 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:26 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:29 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:36 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:40 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:27:47 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:05 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:09 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:13 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:21 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:26 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:38 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:42 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:28:47 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:29:58 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:02 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:06 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:14 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:18 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:26 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:31 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:34 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:40 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:52 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:55 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:30:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:05 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:25 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:30 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:34 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:43 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:48 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:53 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:31:58 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:32:02 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:32:06 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:32:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 08:32:14 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-05-19 08:44:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 08:44:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:32:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:32:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:33:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:34:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:34:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:35:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:36:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:37:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:38:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:39:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:40:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:41:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:42:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:43:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:44:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:45:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:46:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:47:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:48:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:49:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:50:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:51:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:52:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:53:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:54:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:55:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:55:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:55:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:55:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:55:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:56:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 10:57:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 11:06:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 11:06:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 11:06:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-05-19 11:16:24 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:16:32 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:16:38 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:16:44 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:16:50 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:16:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:17:08 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:17:15 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:17:21 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:17:27 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:17:36 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 11:18:43 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-05-19 11:44:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 11:44:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-05-19 12:16:00 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:16:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:16:24 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:16:32 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:16:41 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:16:54 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:02 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:10 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:16 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:23 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:29 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:17:56 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:18:02 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:18:09 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:18:16 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:18:24 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:12:18 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:12:30 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:12:46 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:12:56 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:13:06 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:13:31 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:13:51 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:03 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:15 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:22 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:29 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:35 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:14:43 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-05-19 14:36:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:13:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:14:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:59:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:59:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:59:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-05-19 15:59:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

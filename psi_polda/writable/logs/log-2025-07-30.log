@@ -1,0 +1,344 @@
+WARNING - 2025-07-30 08:34:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 08:35:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 08:35:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-07-30 09:07:55 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-07-30 09:46:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:47:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:47:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:47:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:48:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:49:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:50:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:51:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:22 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:52:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:32 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:41 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 09:53:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 10:51:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 10:51:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-07-30 10:53:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-30 10:54:21 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-30 10:54:39 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-30 10:54:59 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-30 10:55:18 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 198.
+ 1 APPPATH/Controllers/Admin/Hasil.php(198): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-07-30 17:48:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:48:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:48:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:48:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:49:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:26 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 17:50:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-30 20:41:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

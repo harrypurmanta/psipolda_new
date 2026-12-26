@@ -1,0 +1,562 @@
+CRITICAL - 2026-12-22 15:22:29 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Login.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Login->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: login/register]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Login.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Login->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: belakang]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Belakang.php(13): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Belakang->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: POST, Route: login/checklogin]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Login.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Login->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: home]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Home.php(10): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Home->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: materi/pilihanMateri/1]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Materi.php(13): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Materi->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:30 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: rh]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Rh.php(12): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Rh->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: tiu5]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Tiu5.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Tiu5->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: sikapkerja]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Sikapkerja.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Sikapkerja->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: kreplin/petunjukkreplin/6/3]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Kreplin.php(15): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Kreplin->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: pauli/petunjukpauli/11/9]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Pauli.php(17): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Pauli->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: dass/petunjukdass/7/4]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Dass.php(15): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Dass->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: materiN/index/14/19]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\MateriN.php(12): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\MateriN->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: login/logout]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Login.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Login->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Dashboard.php(13): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Dashboard->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:31 --> ErrorException: Cannot redeclare App\Controllers\Admin\Soal::getMateriByGroup()
+[Method: GET, Route: admin/soal]
+in APPPATH\Controllers\Admin\Soal.php on line 770.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/soalsikapkerjamateri]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Soalsikapkerjamateri.php(25): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Soalsikapkerjamateri->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/users]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Users.php(16): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Users->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/userkreplin/2024-01-01/2026-12-31/3/6]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/userpauli/2024-01-01/2026-12-31/9/11]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/userdass/2024-01-01/2026-12-31/4/7]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/userdbi/2024-01-01/2026-12-31/8/10]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/usertiu5/2024-01-01/2026-12-31/5/1]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:32 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/hasil/usersikapkerja/2024-01-01/2026-12-31/13/16]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Hasil.php(20): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Hasil->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:33 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/token]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Token.php(18): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Token->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:33 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/rh]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Rh.php(13): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Rh->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+CRITICAL - 2026-12-22 15:22:33 --> ErrorException: ini_set(): Session ini settings cannot be changed after headers have already been sent
+[Method: GET, Route: admin/reset]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Session ini settings cannot be changed after headers have already been sent', 'C:\\laragon\\www\\psipolda\\psi-v3\\vendor\\codeigniter4\\framework\\system\\Session\\Handlers\\FileHandler.php', 71)
+ 2 SYSTEMPATH\Session\Handlers\FileHandler.php(71): ini_set('session.save_path', 'C:\\laragon\\www\\psipolda\\psi-v3\\writable\\session')
+ 3 SYSTEMPATH\Config\Services.php(701): CodeIgniter\Session\Handlers\FileHandler->__construct(Object(Config\Session), '127.0.0.1')
+ 4 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 5 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 6 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Controllers\Admin\Reset.php(11): CodeIgniter\Config\BaseService::__callStatic('session', [])
+ 9 SYSTEMPATH\CodeIgniter.php(946): App\Controllers\Admin\Reset->__construct()
+10 SYSTEMPATH\CodeIgniter.php(513): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 C:\Users\loko\AppData\Local\Temp\tmp7228.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+DEBUG - 2026-12-22 15:23:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:24 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:27 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:27 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:27 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:28 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-12-22 15:23:28 --> Session: Sessions is enabled, and one exists. Please don't $session->start();
+DEBUG - 2026-12-22 15:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-22 15:23:28 --> ErrorException: Undefined array key 0
+[Method: GET, Route: materiN/index/14/19]
+in APPPATH\Controllers\MateriN.php on line 22.
+ 1 APPPATH\Controllers\MateriN.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\laragon\\www\\psipolda\\psi-v3\\app\\Controllers\\MateriN.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\MateriN->index('14', '19')
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MateriN))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(52): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 C:\Users\loko\AppData\Local\Temp\tmp48E1.tmp_router.php(8): require('C:\\laragon\\www\\psipolda\\index.php')
+DEBUG - 2026-12-22 15:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-22 15:23:30 --> ErrorException: Cannot redeclare App\Controllers\Admin\Soal::getMateriByGroup()
+[Method: GET, Route: admin/soal]
+in APPPATH\Controllers\Admin\Soal.php on line 770.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2026-12-22 15:23:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-22 15:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

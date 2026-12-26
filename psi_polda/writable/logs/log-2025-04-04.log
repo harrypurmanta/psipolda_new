@@ -1,0 +1,34 @@
+CRITICAL - 2025-04-04 05:01:25 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-04-04 10:44:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-04-04 11:04:17 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-04-04 12:22:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 12:22:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 22:55:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 22:55:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-04-04 22:55:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

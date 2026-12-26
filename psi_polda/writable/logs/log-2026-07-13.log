@@ -1,0 +1,24 @@
+WARNING - 2026-07-13 08:05:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-07-13 08:05:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2026-07-13 08:11:57 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 309.
+ 1 APPPATH/Controllers/Admin/Hasil.php(309): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-07-13 08:14:32 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 309.
+ 1 APPPATH/Controllers/Admin/Hasil.php(309): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-07-13 23:26:30 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

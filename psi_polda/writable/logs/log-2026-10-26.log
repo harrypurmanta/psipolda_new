@@ -1,0 +1,16 @@
+WARNING - 2026-10-26 07:46:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-26 07:46:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-26 07:47:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-26 14:46:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-26 14:46:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2026-10-26 14:47:59 --> Undefined array key 0
+in APPPATH/Views/admin/hasiltiu5.php on line 87.
+ 1 APPPATH/Views/admin/hasiltiu5.php(87): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hasiltiu5.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Hasil.php(671): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasiltiu5()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

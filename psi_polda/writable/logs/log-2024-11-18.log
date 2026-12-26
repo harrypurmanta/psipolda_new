@@ -1,0 +1,115 @@
+INFO - 2024-11-18 00:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 00:26:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 07:56:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 07:56:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:10:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:10:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:29:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:29:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:29:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:29:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:29:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:29:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:30:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:30:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:30:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:30:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:30:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:30:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:31:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:31:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:32:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:32:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:32:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:32:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:32:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:32:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:33:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:33:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:34:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:34:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 09:35:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:35:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:35:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:35:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:35:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:35:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:40:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:40:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:40:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:40:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 09:47:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 09:47:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:36:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:36:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:36:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:36:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:36:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:36:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:37:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:37:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:37:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:37:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 10:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:37:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:38:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:38:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:38:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:39:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:39:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:41:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:41:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 10:58:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 10:58:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 12:14:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 12:14:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 12:14:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-18 13:17:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 13:17:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 17:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 17:59:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 19:12:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 19:12:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 19:51:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 19:51:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 20:20:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 20:20:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-18 22:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-18 22:59:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

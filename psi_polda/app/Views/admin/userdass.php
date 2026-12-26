@@ -1,0 +1,215 @@
+<?= $this->include('admin/template/head') ?>
+<body class="layout-top-nav bg-body-tertiary">
+<div class="app-wrapper">
+ <!-- Navbar -->
+ 
+
+<?= $this->include('admin/navbar') ?>
+  <!-- /.navbar -->
+<!-- Content Wrapper. Contains page content -->
+<main class="app-main">
+    <!-- Content Header (Page header) -->
+    <div class="app-content-header">
+      <div class="container-fluid">
+        <div class="row mb-2">
+          <div class="col-sm-6">
+            <h1>Data Users</h1>
+          </div>
+          <div class="col-sm-6">
+            <ol class="breadcrumb float-sm-end">
+              <li class="breadcrumb-item"><a href="<?= base_url() ?>">Home</a></li>
+              <li class="breadcrumb-item active">Users</li>
+            </ol>
+          </div>
+
+      </div><!-- /.container-fluid -->
+    </div>
+
+    <!-- Main content -->
+    <div class="app-content">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <!-- <div class="row"> -->
+                        <div class="row g-3 align-items-end">
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                  <label for="start_dttm">Tanggal Awal</label>
+                                  <input class="form-control" type="date" name="start_dttm" id="start_dttm" value="<?= date("Y-m-d") ?>">
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                  <label for="end_dttm">Tanggal Akhir</label>
+                                  <input class="form-control" type="date" name="end_dttm" id="end_dttm" value="<?= date("Y-m-d") ?>">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group" style="margin-top: 32px;">
+                                  <button type="button" onclick="loadDataUserDass()" class="btn btn-primary">Tampilkan</button>
+                                  <button type="button" onclick="unduhdasssemua()" class="btn btn-danger ml-2"><i class="fa fa-file-pdf"></i> Download Semua PDF</button>
+                                </div>
+                            </div>
+                        </div>
+                    <!-- </div> -->
+                </div>
+              <div class="card-body">
+                <div class="table-responsive">
+<table id="table_userdass" class="table table-bordered table-hover">
+                  <thead>
+                  <tr>
+                    <th style="text-align:center;">No.</th>
+                    <th style="text-align:center;">Nama</th>
+                    <th style="text-align:center;">Satuan</th>
+                    <th style="text-align:center;">TTL</th>
+                    <th style="text-align:center;">Jenis Kelamin</th>
+                    <th style="text-align:center;">No. Hp</th>
+                    <th style="text-align:center;">Action</th>
+                  </tr>
+                  </thead>
+                  <tbody>
+                  </tbody>
+                </table>
+</div>
+              </div>
+              <!-- /.card-body -->
+            </div>
+            <!-- /.card -->
+
+        
+          </div>
+          <!-- /.col -->
+        </div>
+        <!-- /.row -->
+      </div>
+      <!-- /.container-fluid -->
+    </div>
+    <!-- /.content -->
+    <div class="modal fade" id="modal-lg">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header" style="padding: 0px 10px;">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div id="modal_body" class="modal-body">
+
+          </div>
+          
+        </div>
+        <!-- /.modal-content -->
+      </div>
+      <!-- /.modal-dialog -->
+    </div>
+
+  </main>
+  <footer class="app-footer"><div class="container-fluid px-lg-4 d-flex justify-content-between align-items-center"><div><strong>&copy; <?= date('Y') ?> Bagian Psikologi Biro SDM Polda Sumsel.</strong></div><div class="d-none d-sm-inline text-muted">AdminLTE v4</div></div></footer>
+
+</div>
+<?= $this->include('admin/template/scriptjs') ?>
+<!-- Page specific script -->
+<script>
+  $(function () {
+    $('#example2').DataTable({
+      "paging": true,
+      "lengthChange": false,
+      "searching": true,
+      "ordering": true,
+      "info": true,
+      "autoWidth": true,
+      "responsive": true,
+    });
+  });
+
+  loadDataUserDass = () => {
+    let start_date = $("#start_dttm").val();
+    let end_date = $("#end_dttm").val();
+            $("#table_userdass").DataTable({
+                ajax: {
+                    url: "/admin/hasil/getUserDass",
+                    type: "POST",
+                    data: function(d) {
+                        d.start_date = start_date,
+                        d.end_date = end_date
+                    },
+                    dataSrc: function(json) {
+                        let nomor = 1
+                        json.forEach((row, idx) => {
+                            if (idx > 0) {
+                                nomor++
+                            }
+                            row.nomor = nomor
+                        });
+
+                        return json
+                    }
+                },
+                bDestroy: true,
+                pageLength: 100,
+                columns: [{
+                        data: "nomor",
+                        className: "center",
+                        createdCell: function(td, cellData, rowData, row, col) {
+                            $(td).css("vertical-align", "center")
+                        }
+                    },
+                    {
+                        data: "person_nm",
+                        className: "left"
+                    },
+                    {
+                        data: "satuan_nm",
+                        className: "left"
+                    },
+                    {
+                        data: "birth_dttm",
+                        className: "center"
+                    },
+                    {
+                        data: null,
+                        className: "text-center",
+                        render: function(data) {
+                          if (data.gender_cd == "m") {
+                            return `Laki-laki`;
+                          } else {
+                            return `Perempuan`;
+                          }
+                        }
+                    },
+                    {
+                        data: "cellphone",
+                        className: "center"
+                    },
+                    {
+                        data: null,
+                        className: "text-center",
+                        render: function(data) {
+                          return `<button class="btn btn-primary btn-sm" type="button" onclick="lihathasildass(${data.user_id})">Lihat Hasil</button>
+                          <button class="btn btn-primary btn-sm" type="button" onclick="unduhdass(${data.user_id})"><i class="fa fa-download"> PDF</i></button>`
+                        }
+                    }
+                ]
+            })
+        }
+
+        function lihathasildass(user_id) {
+          let start_date = $("#start_dttm").val();
+          let end_date = $("#end_dttm").val();
+          window.open("<?= base_url() ?>/admin/hasil/hasildass/"+start_dttm.value+"/"+end_dttm.value+"/"+user_id,'_blank');
+        }
+        function unduhdass(user_id) {
+          window.open("<?= base_url() ?>/admin/hasil/hasildasspdf/"+user_id,'_blank');
+        }
+        function unduhdasssemua() {
+          let start_date = $("#start_dttm").val();
+          let end_date = $("#end_dttm").val();
+          if(!start_date || !end_date) {
+            alert("Pilih tanggal awal dan akhir terlebih dahulu!");
+            return;
+          }
+          window.open("<?= base_url() ?>/admin/hasil/hasildasssemuapdf/"+start_date+"/"+end_date,'_blank');
+        }
+</script>
+</body>
+</html>

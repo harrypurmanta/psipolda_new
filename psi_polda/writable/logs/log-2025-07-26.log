@@ -1,0 +1,63 @@
+WARNING - 2025-07-26 07:55:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 07:55:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-07-26 07:56:20 --> Undefined array key 0
+in APPPATH/Views/front/rh/index.php on line 90.
+ 1 APPPATH/Views/front/rh/index.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/rh/index.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Rh.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Rh->index()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-26 07:56:25 --> Undefined array key 0
+in APPPATH/Views/front/rh/index.php on line 90.
+ 1 APPPATH/Views/front/rh/index.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/rh/index.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Rh.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Rh->index()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-26 07:57:53 --> Undefined array key 0
+in APPPATH/Views/front/rh/index.php on line 90.
+ 1 APPPATH/Views/front/rh/index.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/rh/index.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Rh.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Rh->index()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-26 07:58:47 --> Undefined array key 0
+in APPPATH/Views/front/rh/index.php on line 428.
+ 1 APPPATH/Views/front/rh/index.php(428): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/rh/index.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Rh.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Rh->index()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-07-26 07:59:13 --> Undefined array key 0
+in APPPATH/Views/front/rh/index.php on line 431.
+ 1 APPPATH/Views/front/rh/index.php(431): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/rh/index.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Rh.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Rh->index()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-07-26 08:39:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 08:39:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 08:39:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 08:43:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 08:43:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-07-26 08:43:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

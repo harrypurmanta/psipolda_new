@@ -1,0 +1,34 @@
+{
+    "name": "psipolda/psi-v3",
+    "type": "project",
+    "description": "Sistem CAT & Inventori Psikologi Polda Sumsel (CodeIgniter 4 + PHP 8.4)",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-intl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "codeigniter4/framework": "^4.6",
+        "phpoffice/phpspreadsheet": "^2.1 || ^3.0 || ^4.0",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "mikey179/vfsstream": "^1.6",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "exclude-from-classmap": [
+            "**/Database/Migrations/**"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

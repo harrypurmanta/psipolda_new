@@ -1,0 +1,1 @@
+WARNING - 2026-05-07 09:16:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

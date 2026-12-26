@@ -1,0 +1,20 @@
+CRITICAL - 2025-12-04 01:47:50 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-04 10:22:44 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(53): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-12-04 12:04:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-12-04 12:04:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-12-04 12:04:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-12-04 19:32:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

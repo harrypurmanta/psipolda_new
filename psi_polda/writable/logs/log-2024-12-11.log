@@ -1,0 +1,242 @@
+ERROR - 2024-12-11 08:04:25 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(41): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-12-11 08:04:25 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(41): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-11 08:23:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 08:23:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 08:40:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 08:40:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-12-11 08:40:49 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 90.
+ 1 APPPATH/Controllers/Admin/Hasil.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-11 11:10:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:11:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:11:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:11:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:11:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:12:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:33 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:13:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:14:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:15:31 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:15:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:15:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:16:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:16:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:16:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:16:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:16:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:18 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:38 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:17:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-12-11 11:18:38 --> Undefined array key 0
+in APPPATH/Controllers/Tryout.php on line 43.
+ 1 APPPATH/Controllers/Tryout.php(43): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Tryout->ujian()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-11 11:18:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:46 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:18:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:14 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:43 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:19:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:29 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:40 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:51 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:55 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:20:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:12 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 11:21:13 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-12-11 11:21:29 --> Undefined array key 0
+in APPPATH/Controllers/Tryout.php on line 43.
+ 1 APPPATH/Controllers/Tryout.php(43): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Tryout->ujian()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-11 14:18:37 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-11 14:18:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-12-11 14:18:54 --> Undefined array key 0
+in APPPATH/Controllers/Admin/Hasil.php on line 90.
+ 1 APPPATH/Controllers/Admin/Hasil.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-12-11 15:58:19 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-12-11 17:42:16 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(41): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-12-11 17:42:16 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(41): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-12-11 17:42:18 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(41): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-12-11 17:42:18 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(41): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-11 21:42:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

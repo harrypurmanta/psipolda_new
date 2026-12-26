@@ -1,0 +1,18 @@
+# Writable runtime files
+/psi_polda/writable/cache/*
+!/psi_polda/writable/cache/index.html
+/psi_polda/writable/debugbar/*
+!/psi_polda/writable/debugbar/.gitkeep
+/psi_polda/writable/logs/*
+!/psi_polda/writable/logs/index.html
+/psi_polda/writable/session/*
+!/psi_polda/writable/session/index.html
+
+# Exported participant report files & archives
+/filehasil/**/*.xlsx
+/*.xlsx
+/psi_polda/public/*.xlsx
+/psi_polda/public/images.zip
+/psi_polda/app/Views/**/*.zip
+*.DS_Store
+._.DS_Store

@@ -1,0 +1,46 @@
+WARNING - 2026-10-03 14:08:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-03 14:08:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2026-10-03 14:09:40 --> Class "App\Models\SoalmodelSKMateri" not found
+in APPPATH/Controllers/Admin/Soalsikapkerjamateri.php on line 29.
+ 1 SYSTEMPATH/CodeIgniter.php(889): App\Controllers\Admin\Soalsikapkerjamateri->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-10-03 14:10:08 --> Invalid file: admin/soalskmateri/soal.php
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Soalsikapkerjamateri.php(53): view()
+ 4 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Soalsikapkerjamateri->index()
+ 5 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-10-03 14:10:50 --> Invalid file: admin/soalskmateri/soal.php
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Soalsikapkerjamateri.php(53): view()
+ 4 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Soalsikapkerjamateri->index()
+ 5 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-10-03 14:11:00 --> Invalid file: admin/soalskmateri/soal.php
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Soalsikapkerjamateri.php(53): view()
+ 4 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Soalsikapkerjamateri->index()
+ 5 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-10-03 14:11:01 --> Invalid file: admin/soalskmateri/soal.php
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Soalsikapkerjamateri.php(53): view()
+ 4 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Soalsikapkerjamateri->index()
+ 5 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2026-10-03 14:12:20 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2026-10-03 14:12:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

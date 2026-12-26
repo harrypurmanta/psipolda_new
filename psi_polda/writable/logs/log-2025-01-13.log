@@ -1,0 +1,378 @@
+WARNING - 2025-01-13 00:09:03 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 00:09:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 00:09:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 00:09:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 08:15:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 08:16:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-01-13 08:38:12 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-01-13 08:38:42 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-01-13 08:55:02 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-01-13 09:32:57 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-01-13 09:38:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 09:38:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 09:38:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2025-01-13 10:27:12 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:03:46 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:03:46 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:03:50 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:03:50 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:04:13 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:04:13 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:06:27 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:06:27 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:06:29 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:06:29 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:06:33 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:06:33 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:07:31 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:07:31 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:07:52 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:07:52 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:09:40 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:09:40 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:09:48 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:09:48 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:11:53 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:11:53 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:13:50 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:13:50 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-13 11:15:34 --> mysqli_sql_exception: Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '=' in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-13 11:15:34 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/Usersmodel.php(52): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH/Controllers/Login.php(110): App\Models\Usersmodel->getbyCellphone()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->simpanregister()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-01-13 11:52:06 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2025-01-13 16:45:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 18:15:54 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2025-01-13 21:16:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

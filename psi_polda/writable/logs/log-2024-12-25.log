@@ -1,0 +1,10 @@
+CRITICAL - 2024-12-25 03:47:19 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(47): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-12-25 20:45:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+WARNING - 2024-12-25 20:46:19 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

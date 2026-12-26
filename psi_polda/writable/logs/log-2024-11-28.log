@@ -1,0 +1,319 @@
+INFO - 2024-11-28 01:04:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 01:04:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 02:35:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 02:35:36 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 04:49:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 04:49:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 06:45:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 06:45:48 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-11-28 06:45:48 --> md5(): Passing null to parameter #1 ($string) of type string is deprecated
+in APPPATH/Controllers/Login.php on line 48.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Login.php(48): md5()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Login->checklogin()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 07:01:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 07:01:23 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 07:01:23 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 07:01:23 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 07:17:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 07:17:25 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:06:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 08:06:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:13:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 08:13:09 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:24:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 08:24:08 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:24:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 08:24:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:24:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:24:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:24:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:26:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:27:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:27:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:27:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:28:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 08:28:15 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 08:28:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:28:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 08:28:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-28 11:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 11:03:28 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 11:07:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 11:07:56 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 12:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 12:13:39 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 13:24:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 13:24:21 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 13:39:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 13:39:07 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 14:00:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 14:00:42 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:24:59 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:24:59 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:24:59 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:25:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:25:17 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:25:17 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:25:17 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:28:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:28:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:28:44 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:28:44 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:28:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:28:47 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:28:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:28:47 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:28:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:28:50 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:28:50 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:28:50 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:28:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:28:52 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+ERROR - 2024-11-28 16:28:52 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1 in /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(213): include('/home/u52837963...')
+#5 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/Common.php(1134): CodeIgniter\View\View->render()
+#7 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/app/Controllers/Materi.php(42): view()
+#8 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+#9 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#10 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/psi-v3/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/u528379632/domains/tespsikologipoldasumsel.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-28 16:28:52 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND status_cd = 'normal'' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 APPPATH/Views/front/pilihanmateri.php(36): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/pilihanmateri.php')
+ 6 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Materi.php(42): view()
+ 9 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Materi->pilihanMateri()
+10 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:28:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:01 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:05 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+CRITICAL - 2024-11-28 16:29:05 --> Undefined array key 0
+in APPPATH/Controllers/Tryout.php on line 44.
+ 1 APPPATH/Controllers/Tryout.php(44): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Tryout->ujian()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2024-11-28 16:29:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 16:29:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 16:29:11 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 20:18:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 20:18:16 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 21:06:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 21:06:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 21:27:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 21:27:30 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 23:09:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 23:09:04 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 23:29:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 23:29:06 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
+INFO - 2024-11-28 23:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2024-11-28 23:40:27 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
