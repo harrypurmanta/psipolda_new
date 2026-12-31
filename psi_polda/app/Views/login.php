@@ -96,6 +96,10 @@
           <p class="text-muted small mb-0">Bagian Psikologi Biro SDM Polda Sumsel</p>
         </div>
 
+        <?php if (session()->getFlashdata('error')) : ?>
+        <div class="alert alert-danger small py-2" role="alert"><?= esc(session()->getFlashdata('error')) ?></div>
+        <?php endif; ?>
+
         <form action="<?= base_url('login/checklogin') ?>" method="post" autocomplete="off">
           <div class="mb-3">
             <label for="username" class="form-label small fw-semibold text-secondary">Username / NRP</label>

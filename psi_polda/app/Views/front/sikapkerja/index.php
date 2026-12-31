@@ -111,7 +111,7 @@
                             window.location.href = "<?= base_url() ?>/sikapkerja/index/"+group_id;
                         }
                     } else {
-                        alert("Token salah/tidak ada, hubungi administrator");
+                        alert(data == "terkunci" ? "Terlalu banyak percobaan token. Coba lagi dalam beberapa menit." : "Token salah/tidak ada, hubungi administrator");
                     }
                     $("#loader-wrapper").addClass("d-none");
                 },

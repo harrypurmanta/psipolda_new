@@ -5,6 +5,7 @@ use App\Controllers\BaseController;
 use App\Models\Usersmodel;
 use App\Models\Soalmodel;
 use App\Models\Tokenmodel;
+use App\Libraries\BatasPercobaan;
 use App\Libraries\IzinUjian;
 use TCPDF;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
@@ -31,8 +32,15 @@ class Token extends BaseController
            
             $token = (string) $this->request->getPost('token');
             $group_id = (int) $this->request->getPost('group_id');
+            $batas = new BatasPercobaan();
+            $kunci = 'token:' . (int) $this->session->get('user_id');
+            if ($batas->coba($kunci) > 0) {
+                echo json_encode("terkunci");
+                return;
+            }
             $check = $this->tokenmodel->checktoken($token,$group_id)->getResult();
             if (count($check)>0) {
+                $batas->batalkan($kunci);
                 (new IzinUjian())->beri($group_id);
                 $ret = "sukses";
             } else {

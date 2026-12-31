@@ -1149,7 +1149,7 @@
                         $("#modal-token").modal("hide");
                         $("#modal-noTest").modal("show");
                     } else {
-                        alert("Token salah/tidak ada, hubungi administrator");
+                        alert(data == "terkunci" ? "Terlalu banyak percobaan token. Coba lagi dalam beberapa menit." : "Token salah/tidak ada, hubungi administrator");
                     }
                     $("#loader-wrapper").addClass("d-none");
                 },

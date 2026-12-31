@@ -147,7 +147,7 @@
                         $("#group_id_notest").val(group_id);
                         $("#materi_id_notest").val(materi_id);
                     } else {
-                        alert("Token salah/tidak ada, hubungi administrator");
+                        alert(data == "terkunci" ? "Terlalu banyak percobaan token. Coba lagi dalam beberapa menit." : "Token salah/tidak ada, hubungi administrator");
                     }
                     $("#loader-wrapper").addClass("d-none");
                 },

@@ -4,6 +4,7 @@ namespace App\Controllers;
 
 use App\Models\Usersmodel;
 use App\Models\Satuanmodel;
+use App\Libraries\BatasPercobaan;
 
 class Login extends BaseController
 {
@@ -51,8 +52,16 @@ class Login extends BaseController
 		$u = $this->request->getPost('username');
 		$p = $this->request->getPost('password');
     	
+		$batas = new BatasPercobaan();
+		$kunci = $this->usersmodel->kunciLogin($u);
+		$tunggu = $batas->coba($kunci);
+		if ($tunggu > 0) {
+			return redirect()->to(base_url('/'))->with('error', BatasPercobaan::pesan($tunggu));
+		}
+
 		$res = $this->usersmodel->checklogin($u,$p);
 			if ($res !== null) {
+			$batas->reset($kunci);
 			$this->session->set($res);
 		  if ($this->session->user_group == "siswa") {
 			$ressession = $this->usersmodel->getMaxSessionUser($this->session->user_id)->getResultArray();
@@ -90,7 +99,7 @@ class Login extends BaseController
 		  	return redirect()->to(base_url('/'));
 		  }
         } else {
-          return redirect()->to(base_url('/'));
+          return redirect()->to(base_url('/'))->with('error', 'Username atau password tidak sesuai.');
         } 
 	}
 

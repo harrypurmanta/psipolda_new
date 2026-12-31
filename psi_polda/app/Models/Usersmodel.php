@@ -60,6 +60,16 @@ class Usersmodel extends Model
         return $this->cocokkanPassword($rows, (string) $password);
     }
 
+    /**
+     * Kunci pembatasan login. Memakai user_id karena MySQL menganggap 'Abc', 'abc ',
+     * dan 'abc' sama, sehingga variasi penulisan tidak memberi jatah baru.
+     */
+    public function kunciLogin($u): string {
+        $row = $this->db->table('users')->selectMin('user_id')->where('user_nm', (string) $u)->get()->getRow();
+
+        return isset($row->user_id) ? 'login:id:'.$row->user_id : 'login:nama:'.strtolower(trim((string) $u));
+    }
+
     public function hashPassword(string $password): string {
         // Tanpa kolom yang cukup lebar, hash terpotong dan user terkunci.
         if (! $this->kolomPasswordSiap()) {

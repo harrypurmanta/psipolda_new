@@ -3,6 +3,7 @@
 namespace App\Controllers;
 
 use App\Models\Usersmodel;
+use App\Libraries\BatasPercobaan;
 
 class Belakang  extends BaseController
 {
@@ -42,8 +43,16 @@ class Belakang  extends BaseController
 		$u = $this->request->getPost('username');
 		$p = $this->request->getPost('password');
     	
+		$batas = new BatasPercobaan();
+		$kunci = $this->usersmodel->kunciLogin($u);
+		$tunggu = $batas->coba($kunci);
+		if ($tunggu > 0) {
+			return redirect()->to(base_url('belakang'))->with('error', BatasPercobaan::pesan($tunggu));
+		}
+
 		$res = $this->usersmodel->checkloginadmin($u,$p);
 		if ($res !== null) {
+			$batas->reset($kunci);
 			$this->session->set($res);
 			if ($this->session->user_group == "owner" || $this->session->user_group == "manajer") {
 				return redirect()->to(base_url('admin'));
