@@ -155,7 +155,7 @@ class Users extends BaseController
             'status_cd' => 'normal'
         ];
         $person_id = $this->usersmodel->simpanperson($data);
-        $pwd = md5($cellphone);
+        $pwd = $this->usersmodel->hashPassword((string) $cellphone);
         $data = [
             "user_nm" => $user_nm,
             "pwd0" => $pwd,
@@ -285,7 +285,7 @@ class Users extends BaseController
         // Password hanya berubah kalau owner mengisi password baru.
         $password_baru = (string) $this->request->getPost("password_baru");
         if ($password_baru !== "") {
-            $data["pwd0"] = md5($password_baru);
+            $data["pwd0"] = $this->usersmodel->hashPassword($password_baru);
         }
         $user_id = $this->usersmodel->updateuser($person_id,$data);
         echo json_encode(array("person_id"=>$person_id,"user_id"=>$user_id));

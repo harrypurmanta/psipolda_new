@@ -21,22 +21,6 @@ class Hasilmodel extends Model
                         ->where('a.group_id',$group_id)
                         ->get();
     }
-    public function checklogin($u,$p) {
-        return $this->db->table('users a')
-                        ->join('person b','b.person_id = a.person_id')
-                        ->where('a.user_nm', $u)
-                        ->where('a.pwd0',$p)
-                        ->where('a.user_group','siswa')
-                        ->get();
-    }
-    public function checkloginadmin($u,$p) {
-        return $this->db->table('users')
-                        ->where('user_nm', $u)
-                        ->where('pwd0',$p)
-                        ->where('user_group','owner')
-                        ->get();
-    }
-
     public function getbyCellphone($cellphone) {
         return $this->db->table('person a')
                         ->select('*')

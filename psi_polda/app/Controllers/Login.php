@@ -50,13 +50,10 @@ class Login extends BaseController
 		
 		$u = $this->request->getPost('username');
 		$p = $this->request->getPost('password');
-		$pwd0 = md5($p);
     	
-		$res = $this->usersmodel->checklogin($u,$pwd0)->getResultArray();
-			if (count($res) > 0) {
-			  foreach ($res as $k) {
-			  	$this->session->set($k);
-			  }
+		$res = $this->usersmodel->checklogin($u,$p);
+			if ($res !== null) {
+			$this->session->set($res);
 		  if ($this->session->user_group == "siswa") {
 			$ressession = $this->usersmodel->getMaxSessionUser($this->session->user_id)->getResultArray();
 			if (count($ressession) > 0) {
@@ -144,7 +141,7 @@ public function simpanregister() {
 						'status_cd' => 'normal'
 					];
 					$person_id = $this->usersmodel->simpanperson($data);
-					$pwd = md5($cellphone);
+					$pwd = $this->usersmodel->hashPassword((string) $cellphone);
 					$datas = [
 						"user_nm" => $user_nm,
 						"pwd0" => $pwd,

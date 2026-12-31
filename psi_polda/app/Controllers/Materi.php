@@ -76,7 +76,8 @@ class Materi extends BaseController
             ];
             $person_id = $this->usersmodel->simpanperson($data);
             $user_nm = strtolower(str_replace(" ","",$person_nm));
-            $pwd = md5("qwerty12345");
+            $password = "qwerty12345";
+            $pwd = $this->usersmodel->hashPassword($password);
             if ($person_id) {
                 $datas = [
                     "user_nm" => $user_nm,
@@ -87,11 +88,9 @@ class Materi extends BaseController
                 ];
                 $user_id = $this->usersmodel->simpanuser($datas);
                 if ($user_id) {
-                    $res = $this->usersmodel->checklogin($user_nm,$pwd)->getResultArray();
-                    if (count($res) > 0) {
-                        foreach ($res as $k) {
-                            $this->session->set($k);
-                        }
+                    $res = $this->usersmodel->checklogin($user_nm,$password);
+                    if ($res !== null) {
+                        $this->session->set($res);
                     }
                     $ret = "sukses";
                 } else {

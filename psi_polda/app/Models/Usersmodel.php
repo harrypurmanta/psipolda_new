@@ -35,23 +35,76 @@ class Usersmodel extends Model
                         ->where('a.group_id',$group_id)
                         ->get();
     }
-    public function checklogin($u,$p) {
-        return $this->db->table('users a')
+    /**
+     * Mengembalikan data peserta tanpa hash password, atau null jika login salah.
+     */
+    public function checklogin($u, $password): ?array {
+        $rows = $this->db->table('users a')
                         ->join('person b','b.person_id = a.person_id')
                         ->where('a.user_nm', $u)
-                        ->where('a.pwd0',$p)
                         ->where('a.user_group','siswa')
                         ->where('a.status_cd','normal')
                         ->where('b.status_cd','normal')
-                        ->get();
+                        ->get()->getResultArray();
+
+        return $this->cocokkanPassword($rows, (string) $password);
     }
-    public function checkloginadmin($u,$p) {
-        return $this->db->table('users')
+
+    public function checkloginadmin($u, $password): ?array {
+        $rows = $this->db->table('users')
                         ->where('user_nm', $u)
-                        ->where('pwd0',$p)
                         ->where('status_cd','normal')
                         ->whereIn('user_group',['owner','manajer'])
-                        ->get();
+                        ->get()->getResultArray();
+
+        return $this->cocokkanPassword($rows, (string) $password);
+    }
+
+    public function hashPassword(string $password): string {
+        // Tanpa kolom yang cukup lebar, hash terpotong dan user terkunci.
+        if (! $this->kolomPasswordSiap()) {
+            throw new \RuntimeException('Kolom users.pwd0 terlalu pendek. Jalankan: php spark migrate');
+        }
+
+        return password_hash($password, PASSWORD_DEFAULT);
+    }
+
+    private function cocokkanPassword(array $rows, string $password): ?array {
+        // Username bisa ganda; seperti sebelumnya, akun terakhir yang cocok dipakai.
+        foreach (array_reverse($rows) as $row) {
+            $hash = $row['pwd0'];
+            $md5  = preg_match('/^[0-9a-f]{32}$/i', $hash) === 1;
+            $cocok = $md5 ? hash_equals(strtolower($hash), md5($password)) : password_verify($password, $hash);
+
+            if (! $cocok) {
+                continue;
+            }
+
+            // Alihkan hash lama saat password asli tersedia, yaitu ketika login.
+            if (($md5 || password_needs_rehash($hash, PASSWORD_DEFAULT)) && $this->kolomPasswordSiap()) {
+                $this->db->table('users')
+                         ->set('pwd0', $this->hashPassword($password))
+                         ->where('user_id', $row['user_id'])
+                         ->where('pwd0', $hash)
+                         ->update();
+            }
+
+            unset($row['pwd0']);
+
+            return $row;
+        }
+
+        return null;
+    }
+
+    private function kolomPasswordSiap(): bool {
+        foreach ($this->db->getFieldData('users') as $kolom) {
+            if ($kolom->name === 'pwd0') {
+                return (int) $kolom->max_length >= 255;
+            }
+        }
+
+        return false;
     }
 
     public function getbyCellphone($cellphone) {

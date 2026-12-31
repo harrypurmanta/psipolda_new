@@ -41,13 +41,10 @@ class Belakang  extends BaseController
 		
 		$u = $this->request->getPost('username');
 		$p = $this->request->getPost('password');
-		$pwd0 = md5($p);
     	
-		$res = $this->usersmodel->checkloginadmin($u,$pwd0)->getResultArray();
-		if (count($res) > 0) {
-			foreach ($res as $k) {
-				$this->session->set($k);
-			}
+		$res = $this->usersmodel->checkloginadmin($u,$p);
+		if ($res !== null) {
+			$this->session->set($res);
 			if ($this->session->user_group == "owner" || $this->session->user_group == "manajer") {
 				return redirect()->to(base_url('admin'));
 			} else {
