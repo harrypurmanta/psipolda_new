@@ -180,17 +180,17 @@ class Users extends BaseController
                     <div class='form-group row'>
                         <label for='person_nm' class='col-sm-2 col-form-label'>Nama</label>
                         <div class='col-4'>
-                        <input type='text' class='form-control' id='person_nm' name='person_nm' value='".$res[0]->person_nm."'>
+                        <input type='text' class='form-control' id='person_nm' name='person_nm' value='".esc($res[0]->person_nm)."'>
                         </div>
                         <label for='satuan' class='col-sm-2 col-form-label'>Satuan</label>
                         <div class='col-4'>
-                        <input type='text' class='form-control' id='satuan' name='satuan' value='".$res[0]->satuan."'>
+                        <input type='text' class='form-control' id='satuan' name='satuan' value='".esc($res[0]->satuan)."'>
                         </div>
                     </div>
                     <div class='form-group row'>
                         <label for='birth_place' class='col-sm-2 col-form-label'>Tempat Lahir</label>
                         <div class='col-4'>
-                        <input type='text' class='form-control' id='birth_place' name='birth_place' value='".$res[0]->birth_place."'>
+                        <input type='text' class='form-control' id='birth_place' name='birth_place' value='".esc($res[0]->birth_place)."'>
                         </div>
                         <label for='birth_dttm' class='col-sm-2 col-form-label'>Tanggal Lahir</label>
                         <div class='col-4'>
@@ -208,18 +208,18 @@ class Users extends BaseController
                         </div>
                         <label for='cellphone' class='col-sm-2 col-form-label'>No. HP</label>
                         <div class='col-4'>
-                        <input type='text' class='form-control' id='cellphone' name='cellphone' value='".$res[0]->cellphone."'>
+                        <input type='text' class='form-control' id='cellphone' name='cellphone' value='".esc($res[0]->cellphone)."'>
                         </div>
                     </div>
 
                     <div class='form-group row'>
                         <label for='user_nm' class='col-sm-2 col-form-label'>Username</label>
                         <div class='col-4'>
-                        <input type='text' class='form-control' id='user_nm' name='user_nm' value='".$res[0]->user_nm."'>
+                        <input type='text' class='form-control' id='user_nm' name='user_nm' value='".esc($res[0]->user_nm)."'>
                         </div>
                         <label for='addr_txt' class='col-sm-2 col-form-label'>Alamat</label>
                         <div class='col-4'>
-                        <textarea class='form-control' id='addr_txt' name='addr_txt'>".$res[0]->addr_txt."</textarea>
+                        <textarea class='form-control' id='addr_txt' name='addr_txt'>".esc($res[0]->addr_txt)."</textarea>
                         </div>
                     </div>
 
@@ -237,7 +237,7 @@ class Users extends BaseController
 
                     </div>
                     <div class='card-footer'>
-                    <button onclick='updateuser(".$res[0]->person_id.")' type='button' class='btn btn-info'>Simpan</button>
+                    <button onclick='updateuser(".(int) $res[0]->person_id.")' type='button' class='btn btn-info'>Simpan</button>
                     <button type='button' class='btn btn-secondary float-end' data-bs-dismiss='modal' aria-label='Close'>Cancel</button>
                     </div>";
                     

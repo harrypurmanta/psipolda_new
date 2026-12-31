@@ -64,43 +64,47 @@ class Rh extends BaseController
 
     public function simpantandatangan()
     {
-        $riwayat_hidup_id = $this->request->getPost('riwayat_hidup_id');
-        $person_id = $this->request->getPost('person_id');
-        $tempat_ttd = $this->request->getPost('tempat_ttd');
-        // $tanggal_ttd = $this->request->getPost('tanggal_ttd');
-        $dataURL = $this->request->getPost('foto');
-        $tanggal_ttd = date('Y-m-d');
+        // Pemilik tanda tangan selalu dari session, bukan dari person_id kiriman browser.
+        $person_id = (int) $this->session->get('person_id');
+        if ($this->session->get('user_nm') == '' || $person_id === 0) {
+            return $this->response->setStatusCode(401)->setJSON(['error' => 'Silakan login terlebih dahulu.']);
+        }
+
+        $riwayat_hidup_id = (int) $this->request->getPost('riwayat_hidup_id');
+        if (! $this->riwayathidupmodel->isRiwayatHidupMilik($riwayat_hidup_id, $person_id)) {
+            return $this->response->setStatusCode(403)->setJSON(['error' => 'Data riwayat hidup tidak ditemukan.']);
+        }
+
+        $parts  = explode(',', (string) $this->request->getPost('foto'));
+        $binary = base64_decode(end($parts), true);
+        $info   = $binary === false || $binary === '' ? false : @getimagesizefromstring($binary);
+        if ($info === false || $info[2] !== IMAGETYPE_PNG) {
+            return $this->response->setStatusCode(422)->setJSON(['error' => 'Foto tidak valid.']);
+        }
 
         $person = $this->riwayathidupmodel->getByPersonId($person_id)->getResult();
-        
-        $parts = explode(',', $dataURL);
-        $base64 = end($parts);
-        $binary = base64_decode($base64);
-        
-        // Simpan ke file (opsional)
-        $namaFile = 'ttd_' . $person_id. '_' . $person[0]->person_nm . '_' . date('Ymd') . '.png';
+        $nama   = preg_replace('/[^A-Za-z0-9_-]+/', '_', $person[0]->person_nm ?? '');
+
+        $namaFile   = 'ttd_' . $person_id . '_' . substr($nama, 0, 100) . '_' . date('Ymd') . '.png';
         $folderPath = FCPATH . 'images/ttd/';
-        if (!is_dir($folderPath)) {
+        if (! is_dir($folderPath)) {
             mkdir($folderPath, 0755, true);
         }
 
         $filePath = $folderPath . $namaFile;
-        file_put_contents($filePath, $binary);
-
-        $data = [
-            'person_id' => $person_id,
-            'nama_file' => $namaFile,
-            'lokasi_file'    => $filePath,
-            'tempat_ttd' => $tempat_ttd,
-            'tanggal_ttd' => $tanggal_ttd
-        ];
-        
-        $simpan = $this->riwayathidupmodel->updateriwayathidup($riwayat_hidup_id, $data);
-        if ($simpan) {
-            echo json_encode("sukses");
-        } else {
-            echo json_encode("gagal");
+        if (file_put_contents($filePath, $binary) === false) {
+            return $this->response->setStatusCode(500)->setJSON(['error' => 'gagal']);
         }
+
+        $simpan = $this->riwayathidupmodel->updateriwayathidup($riwayat_hidup_id, [
+            'person_id'   => $person_id,
+            'nama_file'   => $namaFile,
+            'lokasi_file' => $filePath,
+            'tempat_ttd'  => $this->request->getPost('tempat_ttd'),
+            'tanggal_ttd' => date('Y-m-d'),
+        ]);
+
+        return $this->response->setJSON(json_encode($simpan ? 'sukses' : 'gagal'));
     }
 
     public function InsertNoTest() {

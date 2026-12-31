@@ -321,6 +321,13 @@ class Riwayathidupmodel extends Model
                         ->insert($data);
     }
 
+    public function isRiwayatHidupMilik($riwayat_hidup_id, $person_id) {
+        return $this->db->table('riwayat_hidup')
+                        ->where('riwayat_hidup_id', $riwayat_hidup_id)
+                        ->where('person_id', $person_id)
+                        ->countAllResults() > 0;
+    }
+
     public function updateriwayathidup($riwayat_hidup_id, $data) {
         return $this->db->table('riwayat_hidup')
                         ->set($data)

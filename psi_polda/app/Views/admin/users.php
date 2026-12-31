@@ -61,12 +61,12 @@
                     ?>
                   <tr>
                     <td style="text-align:center;"><?= $no++ ?></td>
-                    <td><?= $key->person_nm ?></td>
-                    <td style="text-align:center;"><?= $key->satuan_nm ?></td>
-                    <td style="text-align:center;"><?= $key->birth_place ?>, <?= date("d F Y", strtotime($key->birth_dttm)); ?></td>
+                    <td><?= esc($key->person_nm) ?></td>
+                    <td style="text-align:center;"><?= esc($key->satuan_nm) ?></td>
+                    <td style="text-align:center;"><?= esc($key->birth_place) ?>, <?= date("d F Y", strtotime($key->birth_dttm)); ?></td>
                     <td style="text-align:center;"><?= ($key->gender_cd == "m" ? "Laki-laki" : "Perempuan") ?></td>
-                    <td style="text-align:center;"><?= $key->user_nm ?></td>
-                    <td style="text-align:center;"><?= $key->cellphone ?></td>
+                    <td style="text-align:center;"><?= esc($key->user_nm) ?></td>
+                    <td style="text-align:center;"><?= esc($key->cellphone) ?></td>
                     <td class="text-center">
                         <?php
                             if (session()->user_group == "owner") {
@@ -217,14 +217,14 @@
           cell9.style.textAlign = "center";
           cell10.style.textAlign = "center";
           cell1.innerHTML = "new";
-          cell2.innerHTML = person_nm;
-          cell3.innerHTML = satuan;
-          cell4.innerHTML = birth_place+","+birth_dttm;
-          cell8.innerHTML = gender_cd;
-          cell7.innerHTML = user_nm;
-          cell5.innerHTML = cellphone;
-          cell6.innerHTML = addr_txt;
-          cell8.innerHTML = user_group;
+          cell2.textContent = person_nm;
+          cell3.textContent = satuan;
+          cell4.textContent = birth_place+","+birth_dttm;
+          cell8.textContent = gender_cd;
+          cell7.textContent = user_nm;
+          cell5.textContent = cellphone;
+          cell6.textContent = addr_txt;
+          cell8.textContent = user_group;
           cell9.innerHTML = "<button data-bs-toggle='modal' data-bs-target='#modal-lg' onclick='editperson("+data.person_id+")' style='font-size:10px;' class='btn btn-secondary'>Edit</button> <button style='font-size:10px;' class='btn btn-danger' onclick='hapuspersom("+data.person_id+")'>Hapus</button>";
         },
         error: function() {
