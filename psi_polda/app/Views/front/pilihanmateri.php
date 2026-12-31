@@ -11,6 +11,10 @@
                         <p class="text-muted small mb-0">Pilih paket materi yang tersedia untuk memulai tes</p>
                     </div>
 
+                    <?php if (session()->getFlashdata('error')) : ?>
+                    <div class="alert alert-warning text-center" role="alert"><?= esc(session()->getFlashdata('error')) ?></div>
+                    <?php endif; ?>
+
                     <div class="row g-3 g-md-4">
                             <?php
                                 $session = session();

@@ -5,6 +5,7 @@ use App\Controllers\BaseController;
 use App\Models\Usersmodel;
 use App\Models\Soalmodel;
 use App\Models\Tokenmodel;
+use App\Libraries\IzinUjian;
 use TCPDF;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
@@ -28,10 +29,11 @@ class Token extends BaseController
 			return redirect()->to(base_url('/'));
 		} else {
            
-            $token = $this->request->getPost('token');
-            $group_id = $this->request->getPost('group_id');
+            $token = (string) $this->request->getPost('token');
+            $group_id = (int) $this->request->getPost('group_id');
             $check = $this->tokenmodel->checktoken($token,$group_id)->getResult();
             if (count($check)>0) {
+                (new IzinUjian())->beri($group_id);
                 $ret = "sukses";
             } else {
                 $ret = "gagal";

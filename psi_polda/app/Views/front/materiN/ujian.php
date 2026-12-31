@@ -1039,7 +1039,7 @@ if (!isset($materi_nm) || empty($materi_nm)) {
                 } else if (data.proc === "selesai") {
                     let mtri = materi + 1;
                     if (mtri == 22) {
-                        updateFinishRespon(group_id, mtri);
+                        updateFinishRespon(materi, group_id);
                         Swal.fire({
                             title: "Tes Selesai",
                             text: "Anda telah menyelesaikan tes ini.",

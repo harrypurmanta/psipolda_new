@@ -3,6 +3,7 @@
 namespace Config;
 
 use App\Filters\AdminAuth;
+use App\Filters\TokenUjian;
 use CodeIgniter\Config\Filters as BaseFilters;
 use CodeIgniter\Filters\Cors;
 use CodeIgniter\Filters\CSRF;
@@ -27,6 +28,7 @@ class Filters extends BaseFilters
      */
     public array $aliases = [
         'adminauth'     => AdminAuth::class,
+        'tokenujian'    => TokenUjian::class,
         'csrf'          => CSRF::class,
         'toolbar'       => DebugToolbar::class,
         'honeypot'      => Honeypot::class,
@@ -75,6 +77,7 @@ class Filters extends BaseFilters
     public array $globals = [
         'before' => [
             'adminauth', // Login & peran untuk App\Controllers\Admin
+            'tokenujian', // Login & token untuk halaman ujian
             // 'honeypot',
             // 'csrf',
             // 'invalidchars',
