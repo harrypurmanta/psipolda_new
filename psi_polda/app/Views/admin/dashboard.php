@@ -112,10 +112,12 @@
                     <span><i class="bi bi-person-vcard me-2"></i>Cetak PDF Riwayat Hidup (RH)</span>
                     <i class="bi bi-chevron-right"></i>
                   </a>
+                  <?php if (session()->get('user_group') === 'owner') : ?>
                   <a href="<?= base_url('admin/reset') ?>" class="btn btn-outline-warning text-start d-flex justify-content-between align-items-center">
                     <span><i class="bi bi-arrow-counterclockwise me-2"></i>Reset Jawaban per Satuan</span>
                     <i class="bi bi-chevron-right"></i>
                   </a>
+                  <?php endif; ?>
                 </div>
               </div>
             </div>

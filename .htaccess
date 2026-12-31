@@ -11,6 +11,12 @@ Options All -Indexes
 	Options +FollowSymlinks
 	RewriteEngine On
 
+	# Blokir akses web ke kode aplikasi, laporan peserta, dan file tersembunyi
+	# (.env, .git). Aplikasi tetap bisa membacanya lewat PHP.
+	RewriteRule ^(psi_polda|psi-v3|filehasil)(/|$) - [F,L,NC]
+	RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L,NC]
+	RewriteRule ^[^/]+\.xlsx$ - [F,L,NC]
+
 	# If you installed CodeIgniter in a subfolder, you will need to
 	# change the following line to match the subfolder you need.
 	# http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritebase

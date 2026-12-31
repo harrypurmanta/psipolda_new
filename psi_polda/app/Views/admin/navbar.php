@@ -55,11 +55,13 @@ $seg2    = strtolower($uri->getSegment(2));
             <i class="bi bi-person-vcard me-1"></i> RH
           </a>
         </li>
+        <?php if ($session->get('user_group') === 'owner') : ?>
         <li class="nav-item">
           <a href="<?= base_url('admin/reset') ?>" class="nav-link <?= ($seg2 === 'reset') ? 'active' : '' ?>">
             <i class="bi bi-arrow-counterclockwise me-1"></i> Reset
           </a>
         </li>
+        <?php endif; ?>
       </ul>
 
       <ul class="navbar-nav ms-auto align-items-xl-center gap-2 mt-2 mt-xl-0">

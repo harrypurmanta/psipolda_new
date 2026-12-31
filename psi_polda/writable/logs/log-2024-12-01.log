@@ -1,8 +1,0 @@
-INFO - 2024-12-01 10:25:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
-WARNING - 2024-12-01 10:25:35 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-INFO - 2024-12-01 10:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
-WARNING - 2024-12-01 10:34:24 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-INFO - 2024-12-01 16:51:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
-WARNING - 2024-12-01 16:51:45 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-INFO - 2024-12-01 18:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
-WARNING - 2024-12-01 18:28:53 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

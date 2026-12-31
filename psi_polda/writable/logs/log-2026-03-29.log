@@ -1,9 +1,0 @@
-CRITICAL - 2026-03-29 11:51:30 --> Undefined array key 0
-in APPPATH/Controllers/Admin/Hasil.php on line 309.
- 1 APPPATH/Controllers/Admin/Hasil.php(309): CodeIgniter\Debug\Exceptions->errorHandler()
- 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin\Hasil->hasildass()
- 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
- 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
- 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
-WARNING - 2026-03-29 12:01:57 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-WARNING - 2026-03-29 12:55:10 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

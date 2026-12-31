@@ -1,3 +1,6 @@
+# Environment (kredensial)
+/psi_polda/.env
+
 # Writable runtime files
 /psi_polda/writable/cache/*
 !/psi_polda/writable/cache/index.html

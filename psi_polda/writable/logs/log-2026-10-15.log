@@ -1,5 +1,0 @@
-WARNING - 2026-10-15 08:25:58 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-WARNING - 2026-10-15 08:26:00 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-WARNING - 2026-10-15 08:26:44 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-WARNING - 2026-10-15 12:19:34 --> Session: Sessions is enabled, and one exists.Please don't $session->start();
-WARNING - 2026-10-15 12:19:49 --> Session: Sessions is enabled, and one exists.Please don't $session->start();

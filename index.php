@@ -43,7 +43,7 @@ if (getcwd() . DIRECTORY_SEPARATOR !== FCPATH) {
  *---------------------------------------------------------------
  */
 
-require FCPATH . 'psi-v3/app/Config/Paths.php';
+require FCPATH . 'psi_polda/app/Config/Paths.php';
 
 $paths = new Paths();
 
