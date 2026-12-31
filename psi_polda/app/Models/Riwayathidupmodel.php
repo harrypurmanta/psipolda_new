@@ -321,9 +321,10 @@ class Riwayathidupmodel extends Model
                         ->insert($data);
     }
 
-    public function isRiwayatHidupMilik($riwayat_hidup_id, $person_id) {
-        return $this->db->table('riwayat_hidup')
-                        ->where('riwayat_hidup_id', $riwayat_hidup_id)
+    // Primary key setiap tabel RH bernama <tabel>_id.
+    public function isMilikPerson(string $tabel, int $id, int $person_id): bool {
+        return $id > 0 && $person_id > 0 && $this->db->table($tabel)
+                        ->where($tabel.'_id', $id)
                         ->where('person_id', $person_id)
                         ->countAllResults() > 0;
     }

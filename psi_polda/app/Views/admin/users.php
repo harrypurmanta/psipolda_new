@@ -260,7 +260,8 @@
             "user_nm" : user_nm,
             "user_group" : user_group,
             "gender_cd" : gender_cd,
-            "person_id" : person_id
+            "person_id" : person_id,
+            "password_baru" : $("#password_baru").val()
       },
       success: function(data) {
         $('#modal-lg').modal("hide");

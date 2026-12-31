@@ -232,6 +232,10 @@ class Users extends BaseController
                         <option value='owner' ".($res[0]->user_group=="owner"?"selected":"").">Owner</option>
                         </select>
                         </div>
+                        <label for='password_baru' class='col-sm-2 col-form-label'>Password Baru</label>
+                        <div class='col-4'>
+                        <input type='password' class='form-control' id='password_baru' name='password_baru' autocomplete='new-password' placeholder='Kosongkan jika tidak diubah'>
+                        </div>
                     
                     </div>
 
@@ -272,14 +276,17 @@ class Users extends BaseController
             'status_cd' => 'normal'
         ];
         $this->usersmodel->updateperson($person_id,$data);
-        $pwd = md5($cellphone);
         $data = [
             "user_nm" => $user_nm,
-            "pwd0" => $pwd,
             "user_group" => $user_group,
             "person_id" => $person_id,
             'status_cd' => 'normal'
         ];
+        // Password hanya berubah kalau owner mengisi password baru.
+        $password_baru = (string) $this->request->getPost("password_baru");
+        if ($password_baru !== "") {
+            $data["pwd0"] = md5($password_baru);
+        }
         $user_id = $this->usersmodel->updateuser($person_id,$data);
         echo json_encode(array("person_id"=>$person_id,"user_id"=>$user_id));
     }

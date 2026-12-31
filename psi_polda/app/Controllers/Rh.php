@@ -15,6 +15,24 @@ class Rh extends BaseController
 	}
 
 
+    // Pemilik data selalu dari session, bukan dari person_id kiriman browser.
+    private function personId(): int
+    {
+        return $this->session->get('user_nm') == '' ? 0 : (int) $this->session->get('person_id');
+    }
+
+    private function milikSendiri(string $tabel, int $id): bool
+    {
+        return $this->riwayathidupmodel->isMilikPerson($tabel, $id, $this->personId());
+    }
+
+    private function tolakAkses(int $status = 403)
+    {
+        $pesan = $status === 401 ? 'Silakan login terlebih dahulu.' : 'Data tidak ditemukan.';
+
+        return $this->response->setStatusCode($status)->setJSON(['error' => $pesan]);
+    }
+
     public function index()
     {
         if ($this->session->get("user_nm") == "") {
@@ -36,6 +54,9 @@ class Rh extends BaseController
     }
 
     public function simpanjawaban() {
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
         $jawaban = $this->request->getPost('jawaban');
         foreach ($jawaban as $pertanyaan_id => $isi) {
             
@@ -71,7 +92,7 @@ class Rh extends BaseController
         }
 
         $riwayat_hidup_id = (int) $this->request->getPost('riwayat_hidup_id');
-        if (! $this->riwayathidupmodel->isRiwayatHidupMilik($riwayat_hidup_id, $person_id)) {
+        if (! $this->milikSendiri('riwayat_hidup', $riwayat_hidup_id)) {
             return $this->response->setStatusCode(403)->setJSON(['error' => 'Data riwayat hidup tidak ditemukan.']);
         }
 
@@ -108,6 +129,9 @@ class Rh extends BaseController
     }
 
     public function InsertNoTest() {
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
         $notest = $this->request->getPost('notest');
         $group_id = $this->request->getPost('group_id');
 
@@ -147,7 +171,7 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $keluarga = $this->riwayathidupmodel->getDataKeluargaByPersonId($person_id)->getResult();
         echo json_encode($keluarga);
     }
@@ -156,7 +180,7 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $formal = $this->riwayathidupmodel->getDataPendidikanFormalByPersonId($person_id)->getResult();
         echo json_encode($formal);
     }
@@ -165,7 +189,10 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $riwayat_pendidikan_formal_id = $this->request->getPost('riwayat_pendidikan_formal_id');
+        $riwayat_pendidikan_formal_id = (int) $this->request->getPost('riwayat_pendidikan_formal_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_formal', $riwayat_pendidikan_formal_id)) {
+            return $this->tolakAkses();
+        }
         $keluarga = $this->riwayathidupmodel->getDataPendidikanFormalById($riwayat_pendidikan_formal_id)->getResult();
         echo json_encode($keluarga);
     }
@@ -174,7 +201,7 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $res = $this->riwayathidupmodel->getDataPendidikanPolriByPersonId($person_id)->getResult();
         echo json_encode($res);
     }
@@ -183,7 +210,10 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $riwayat_pendidikan_polri_id = $this->request->getPost('riwayat_pendidikan_polri_id');
+        $riwayat_pendidikan_polri_id = (int) $this->request->getPost('riwayat_pendidikan_polri_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_polri_id)) {
+            return $this->tolakAkses();
+        }
         $res = $this->riwayathidupmodel->getDataPendidikanPolriById($riwayat_pendidikan_polri_id)->getResult();
         echo json_encode($res);
     }
@@ -192,7 +222,7 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $res = $this->riwayathidupmodel->getDataPendidikanSpesialisByPersonId($person_id)->getResult();
         echo json_encode($res);
     }
@@ -201,7 +231,10 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $riwayat_pendidikan_spesialis_id = $this->request->getPost('riwayat_pendidikan_spesialis_id');
+        $riwayat_pendidikan_spesialis_id = (int) $this->request->getPost('riwayat_pendidikan_spesialis_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_spesialis_id)) {
+            return $this->tolakAkses();
+        }
         $res = $this->riwayathidupmodel->getDataPendidikanSpesialisById($riwayat_pendidikan_spesialis_id)->getResult();
         echo json_encode($res);
     }
@@ -210,7 +243,7 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $res = $this->riwayathidupmodel->getDataRiwayatPekerjaanByPersonId($person_id)->getResult();
         echo json_encode($res);
     }
@@ -219,7 +252,10 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $riwayat_pekerjaan_id = $this->request->getPost('riwayat_pekerjaan_id');
+        $riwayat_pekerjaan_id = (int) $this->request->getPost('riwayat_pekerjaan_id');
+        if (! $this->milikSendiri('riwayat_pekerjaan', $riwayat_pekerjaan_id)) {
+            return $this->tolakAkses();
+        }
         $res = $this->riwayathidupmodel->getDataRiwayatPekerjaanById($riwayat_pekerjaan_id)->getResult();
         echo json_encode($res);
     }
@@ -229,9 +265,12 @@ class Rh extends BaseController
 			return redirect()->to(base_url('/'));
 		}
         
-        $riwayat_hidup_id = $this->request->getPost('riwayat_hidup_id');
+        $riwayat_hidup_id = (int) $this->request->getPost('riwayat_hidup_id');
+        if ($riwayat_hidup_id !== 0 && ! $this->milikSendiri('riwayat_hidup', $riwayat_hidup_id)) {
+            return $this->tolakAkses();
+        }
         $jenis_pengajuan_id = $this->request->getPost('jenis_pengajuan_id');
-        $person_id = $this->request->getPost('person_id');
+        $person_id = $this->personId();
         $person_nm = $this->request->getPost('person_nm');
         $birth_place = $this->request->getPost('birth_place');
         // $birth_dttm = $this->request->getPost('birth_dttm');
@@ -294,8 +333,11 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $person_id = $this->request->getPost('person_id');
-        $keluarga_id = $this->request->getPost('keluarga_id');
+        $person_id = $this->personId();
+        $keluarga_id = (int) $this->request->getPost('keluarga_id');
+        if ($keluarga_id !== 0 && ! $this->milikSendiri('keluarga', $keluarga_id)) {
+            return $this->tolakAkses();
+        }
         $person_nm_keluarga = $this->request->getPost('person_nm_keluarga');
         $hubungan = $this->request->getPost('hubungan');
         $jenis_kelamin = $this->request->getPost('jenis_kelamin');
@@ -337,8 +379,11 @@ class Rh extends BaseController
 			return redirect()->to(base_url('/'));
 		}
 
-        $riwayat_pendidikan_formal_id = $this->request->getPost('riwayat_pendidikan_formal_id');
-        $person_id = $this->request->getPost('person_id');
+        $riwayat_pendidikan_formal_id = (int) $this->request->getPost('riwayat_pendidikan_formal_id');
+        if ($riwayat_pendidikan_formal_id !== 0 && ! $this->milikSendiri('riwayat_pendidikan_formal', $riwayat_pendidikan_formal_id)) {
+            return $this->tolakAkses();
+        }
+        $person_id = $this->personId();
         $nama_sekolah = $this->request->getPost('nama_sekolah');
         $jenjang_pendidikan_id = $this->request->getPost('jenjang_pendidikan_id');
         $jurusan = $this->request->getPost('jurusan');
@@ -376,8 +421,11 @@ class Rh extends BaseController
 			return redirect()->to(base_url('/'));
 		}
 
-        $riwayat_pendidikan_polri_id = $this->request->getPost('riwayat_pendidikan_polri_id');
-        $person_id = $this->request->getPost('person_id');
+        $riwayat_pendidikan_polri_id = (int) $this->request->getPost('riwayat_pendidikan_polri_id');
+        if ($riwayat_pendidikan_polri_id !== 0 && ! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_polri_id)) {
+            return $this->tolakAkses();
+        }
+        $person_id = $this->personId();
         $jenis_pendidikan_polri = $this->request->getPost('jenis_pendidikan_polri');
         $tempat_pendidikan_polri = $this->request->getPost('tempat_pendidikan_polri');
         $tahun_pendidikan_polri = $this->request->getPost('tahun_pendidikan_polri');
@@ -411,8 +459,11 @@ class Rh extends BaseController
 			return redirect()->to(base_url('/'));
 		}
 
-        $riwayat_pendidikan_spesialis_id = $this->request->getPost('riwayat_pendidikan_spesialis_id');
-        $person_id = $this->request->getPost('person_id');
+        $riwayat_pendidikan_spesialis_id = (int) $this->request->getPost('riwayat_pendidikan_spesialis_id');
+        if ($riwayat_pendidikan_spesialis_id !== 0 && ! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_spesialis_id)) {
+            return $this->tolakAkses();
+        }
+        $person_id = $this->personId();
         $jenis_pendidikan_spesialis = $this->request->getPost('jenis_pendidikan_spesialis');
         $tempat_pendidikan_spesialis = $this->request->getPost('tempat_pendidikan_spesialis');
         $tahun_pendidikan_spesialis = $this->request->getPost('tahun_pendidikan_spesialis');
@@ -446,8 +497,11 @@ class Rh extends BaseController
 			return redirect()->to(base_url('/'));
 		}
 
-        $riwayat_pekerjaan_id = $this->request->getPost('riwayat_pekerjaan_id');
-        $person_id = $this->request->getPost('person_id');
+        $riwayat_pekerjaan_id = (int) $this->request->getPost('riwayat_pekerjaan_id');
+        if ($riwayat_pekerjaan_id !== 0 && ! $this->milikSendiri('riwayat_pekerjaan', $riwayat_pekerjaan_id)) {
+            return $this->tolakAkses();
+        }
+        $person_id = $this->personId();
         $riwayat_jabatan = $this->request->getPost('riwayat_jabatan');
         // $riwayat_mulai = $this->request->getPost('riwayat_mulai');
         // $riwayat_selesai = $this->request->getPost('riwayat_selesai');
@@ -490,13 +544,22 @@ class Rh extends BaseController
         if ($this->session->get("user_nm") == "") {
 			return redirect()->to(base_url('/'));
 		}
-        $keluarga_id = $this->request->getPost('keluarga_id');
+        $keluarga_id = (int) $this->request->getPost('keluarga_id');
+        if (! $this->milikSendiri('keluarga', $keluarga_id)) {
+            return $this->tolakAkses();
+        }
         $keluarga = $this->riwayathidupmodel->getDataKeluargaById($keluarga_id)->getResult();
         echo json_encode($keluarga);
     }
 
     public function hapuskeluarga() {
-        $keluarga_id = $this->request->getPost('keluarga_id');
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
+        $keluarga_id = (int) $this->request->getPost('keluarga_id');
+        if (! $this->milikSendiri('keluarga', $keluarga_id)) {
+            return $this->tolakAkses();
+        }
         $data = [
             'status_cd' => 'nullified'
         ];
@@ -509,7 +572,13 @@ class Rh extends BaseController
     }
 
     public function hapuspendidikanformal() {
-        $riwayat_pendidikan_formal_id = $this->request->getPost('riwayat_pendidikan_formal_id');
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
+        $riwayat_pendidikan_formal_id = (int) $this->request->getPost('riwayat_pendidikan_formal_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_formal', $riwayat_pendidikan_formal_id)) {
+            return $this->tolakAkses();
+        }
         $data = [
             'status_cd' => 'nullified'
         ];
@@ -522,7 +591,13 @@ class Rh extends BaseController
     }
 
     public function hapuspendidikanpolri() {
-        $riwayat_pendidikan_polri_id = $this->request->getPost('riwayat_pendidikan_polri_id');
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
+        $riwayat_pendidikan_polri_id = (int) $this->request->getPost('riwayat_pendidikan_polri_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_polri_id)) {
+            return $this->tolakAkses();
+        }
         $data = [
             'status_cd' => 'nullified'
         ];
@@ -535,7 +610,13 @@ class Rh extends BaseController
     }
 
     public function hapuspendidikanspesialis() {
-        $riwayat_pendidikan_spesialis_id = $this->request->getPost('riwayat_pendidikan_spesialis_id');
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
+        $riwayat_pendidikan_spesialis_id = (int) $this->request->getPost('riwayat_pendidikan_spesialis_id');
+        if (! $this->milikSendiri('riwayat_pendidikan_polri', $riwayat_pendidikan_spesialis_id)) {
+            return $this->tolakAkses();
+        }
         $data = [
             'status_cd' => 'nullified'
         ];
@@ -548,7 +629,13 @@ class Rh extends BaseController
     }
 
     public function hapusriwayatpekerjaan() {
-        $riwayat_pekerjaan_id = $this->request->getPost('riwayat_pekerjaan_id');
+        if ($this->personId() === 0) {
+            return $this->tolakAkses(401);
+        }
+        $riwayat_pekerjaan_id = (int) $this->request->getPost('riwayat_pekerjaan_id');
+        if (! $this->milikSendiri('riwayat_pekerjaan', $riwayat_pekerjaan_id)) {
+            return $this->tolakAkses();
+        }
         $data = [
             'status_cd' => 'nullified'
         ];
